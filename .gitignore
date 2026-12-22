@@ -1,0 +1,13 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+~$*.xlsx
+~$*.docx
+
+# EasyEDA temporary / auto-backup files
+*.eprj2.bak
+*.lceda.bak
